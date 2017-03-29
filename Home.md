@@ -5,9 +5,7 @@
 Response:
 ``` json
 {
-  "track": {
-    "title": "I know you want me",
-    "link": "http://tallerify.com/tracks/play/jhb1lj1,em12nlh3123jh"
-  }
+  "title": "I know you want me",
+  "link": "http://tallerify.com/tracks/play/jhb1lj1,em12nlh3123jh"
 }
 ```
