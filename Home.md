@@ -10,7 +10,7 @@ Response:
 }
 ```
 
-### `GET` /ping
+#### `GET` /ping
 
 Response:
 ``` json
