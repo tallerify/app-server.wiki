@@ -15,6 +15,6 @@ Response:
 Response:
 ``` json
 {
-  "songId": "pong"
+  "ping": "pong"
 }
 ```
