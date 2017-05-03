@@ -1,6 +1,6 @@
 # Tallerify App Server REST API
 
-> `GET` /tracks/$id
+### `GET` /tracks/$id
 
 Response:
 ``` json
@@ -10,7 +10,7 @@ Response:
 }
 ```
 
-> `GET` /ping
+### `GET` /ping
 
 Response:
 ``` json
