@@ -9,3 +9,12 @@ Response:
   "url": "http://tallerify.com/tracks/moonlight.mp3"
 }
 ```
+
+> `GET` /ping
+
+Response:
+``` json
+{
+  "songId": "pong"
+}
+```
