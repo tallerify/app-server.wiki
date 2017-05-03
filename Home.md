@@ -5,10 +5,7 @@
 Response:
 ``` json
 {
-  "title": "I know you want me",
-  "artist": {
-    "name": "Ricardo King Fort"
-  },
-  "href": "http://tallerify.com/tracks/play/jhb1lj1,em12nlh3123jh"
+  "songId": 123456,
+  "url": "http://tallerify.com/tracks/moonlight.mp3"
 }
 ```
