@@ -5,16 +5,29 @@
 Response:
 ``` json
 {
-  "songId": 123456,
+  "trackId": 123456,
   "url": "http://tallerify.com/tracks/moonlight.mp3"
 }
 ```
 
-#### `GET` /ping
+#### `GET` /tracks/$id
 
 Response:
 ``` json
 {
-  "ping": "pong"
+  "trackId": 123456,
+  "url": "http://tallerify.com/tracks/moonlight.mp3"
+}
+```
+
+#### `POST` /tracks
+
+Expected params:
+* Multipart mp3 file
+
+Response:
+``` json
+{
+  "trackId": 1234567890
 }
 ```
